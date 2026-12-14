@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAY 6 OF 30 DAYS CHALLENGE</title>
+</head>
+<body>
+    <form action="#" method="post">
+    <fieldset>
+        <legend><b>Student Details</b></legend>
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" required>
+        
+        <br><br>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        
+        <br><br>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+        
+        <br><br>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob">
+
+        <p>Gender:</p>
+
+        <label><input type="radio" id="male" name="gender" value="Male">
+        Male</label>
+
+        <label><input type="radio" id="female" name="gender" value="Female">
+        Female</label>   
+    </fieldset>
+
+    <fieldset>
+        <legend><b>Additional Information</b></legend>
+        <label for="course">Choose a course</label>
+        <select id="course" name="course">
+            <option value="">-- Select--</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">JavaScript</option>
+        </select>
+        
+        <p>Select your interests</p>
+        <label><input type="checkbox" id="interest" name="interest" value="html">
+        Web Structure</label>
+       <br> 
+        <label><input type="checkbox" id="interest" name="interest" value="js">
+        Interactivity</label>
+        <br>
+        <label><input type="checkbox" id="interest" name="interest" value="html">
+        Forms</label>
+        <br>
+        <label><input type="checkbox" id="interest" name="interest" value="css">
+        Web Layout</label>
+        <br> 
+        <label><input type="checkbox" id="interest" name="interest" value="js">
+        Animations</label>
+        <br>
+        <label><input type="checkbox" id="interest" name="interest" value="css">
+        Typography</label>
+        <br><br>
+
+        <label for="message">Message Box</label><br>
+        <textarea id="message" name="message" rows="4" cols="28" placeholder="Write your expectations here..."></textarea>
+    </fieldset>
+
+    <br>
+    <button type="submit">Submit</button>
+    <button type="reset">Clear Form</button>
+
+    </form>
+</body>
+</html>
