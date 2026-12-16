@@ -1,0 +1,45 @@
+body {background-color: #f4f7fb;
+}
+p {
+        color: rgb(255, 0, 157);
+    }
+p {
+        color: red;
+}
+h1 {
+    color: #542B49;
+    font-family: Georgia, serif;
+    font-size: 36px;
+}
+
+p {
+    color: #45404A;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+a {
+    color: #B45F83;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+}
+.card {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 10px;
+}
+#main-title {
+    text-transform: uppercase;
+    color: #542B49;
+}
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: #542B49;
+}
+nav a {
+    color: #286B68;
+    text-decoration: none;
+    font-weight: bold;
+}
