@@ -1,0 +1,24 @@
+h1 {
+    color: blue;
+}
+
+.heading {
+    color: green;
+}
+
+#title {
+    color: red;
+}
+body {
+    color: brown;
+    font-family: Arial, sans-serif;
+    border: 2px solid black;
+}
+/*
+Specificity scores:
+h1 - 0,0,0,1
+.heading - 0,0,1,0
+#title - 0,1,0,0
+body - 0,0,0,1
+.box - 0,0,1,0
+*/
