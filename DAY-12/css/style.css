@@ -1,0 +1,58 @@
+body {background-color: #e5fcf5;
+    font-family: "Lora", serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+h1 {
+    text-align: center;
+    letter-spacing: 0.05rem;
+    text-transform: uppercase;
+    font-size: 2rem;
+}
+
+p {
+    color: #210124;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+a {
+    color: #750d37;
+}
+.card {
+    background-color: #fefffe;
+    padding: 20px;
+    border-radius: 10px;
+}
+#main-title {
+    text-transform: uppercase;
+    color: #210124;
+}
+h1, h2, h3 {
+    color: #210124;
+}
+nav a {
+    color: #750d37;
+    text-decoration: none;
+    font-weight: bold;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Oswald", sans-serif;
+    font-weight: 600;
+}
+.hero {
+    background-color: #e5fcf5;
+    background-image: url("../images/linkedin-headshot.png");
+    background-size: cover;
+    background-position: center;
+}
+nav {
+    background-color: rgb(179, 222, 193);
+}
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+}
