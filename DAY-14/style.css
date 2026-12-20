@@ -1,0 +1,66 @@
+* {box-sizing: border-box;}
+main section {
+    min-height: 100vh;
+}
+.subject {
+  width: 150px;
+  height: 100px;
+  background-color: lightblue;
+  position: static;
+  
+}
+.card {
+    position: relative;
+    width: 300px;
+    padding: 30px;
+    background-color: #e5fcf5;
+    border: 1px solid #210124;
+}
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #750d37;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #210124;
+    padding: 15px;
+}
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #750d37;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+}
+.mastery-goal,
+.impact-goal {
+    width: 220px;
+    padding: 20px;
+    color: white;
+    position: relative;
+}
+.mastery-goal {
+    background-color: #210124;
+}
+
+.impact-goal {
+    background-color: #750d37;
+    top: -40px;
+    left: 40px;
+}
+.mastery-goal {
+    z-index: 1;
+}
+
+.impact-goal {
+    z-index: 100;
+}
