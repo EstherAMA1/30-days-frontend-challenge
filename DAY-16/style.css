@@ -52,13 +52,3 @@ body {
     background-color: #e5fcf5;
     color: #210124;
 }
-@media (max-width: 600px) {
-    body {
-        grid-template-columns: 1fr;
-        grid-template-areas:
-            "header"
-            "main"
-            "aside"
-            "footer";
-    }
-}

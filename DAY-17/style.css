@@ -1,0 +1,142 @@
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+.gallery img {
+    width: 100%;
+    height:200px;   
+    object-fit: cover;
+}
+.gallery .featured {
+    grid-column: span 1;
+}
+body {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "main"
+        "aside"
+        "footer";
+    gap: 16px;
+}
+.page-header {
+    grid-area: header;
+}
+
+.page-main {
+    grid-area: main;
+    padding: 20px;
+}
+
+.page-aside {
+    grid-area: aside;
+}
+
+.page-footer {
+    grid-area: footer;
+}
+.page-header,
+.page-aside,
+.page-footer {
+    padding: 20px;
+}
+.page-header,
+.page-footer {
+    background-color: #210124;
+    color: #fefffe;
+}
+
+.page-aside {
+    background-color: #e5fcf5;
+    color: #210124;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #210124;
+    flex-direction: column;
+}
+
+.navbar .logo {
+    color: #fefffe;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    color: #fefffe;
+    text-decoration: none;
+}
+
+.navbar ul li a:hover {
+    color: #b3dec1;
+}
+.navbar ul {
+    flex-direction: column;
+}
+@media (min-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery .featured {
+        grid-column: span 2;
+    }
+
+    body {
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas:
+            "header header"
+            "main aside"
+            "footer footer";
+    }
+
+    .navbar {
+       flex-direction: row;
+       justify-content: space-between;
+    }
+
+    .navbar ul {
+        flex-direction: row;
+    }
+}
+@media (min-width: 1024px) {
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .gallery .featured {
+        grid-column: span 2;
+    }
+
+    body {
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 1.125rem;
+    }
+    
+   
+}
+img {
+    max-width: 100%;
+}
+
+.gallery img {
+    height: 200px;
+    object-fit: cover;
+}
+
