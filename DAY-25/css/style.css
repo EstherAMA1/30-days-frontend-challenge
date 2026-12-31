@@ -1,0 +1,92 @@
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --color-background: #F8F3EF;
+    --color-soft: #E8C9CC;
+    --color-accent: #A64D68;
+    --color-gold: #C5A477;
+    --color-text: #30252B;
+    --color-white: #FFFFFF;
+
+    --font-heading: "Cormorant Garamond", serif;
+    --font-body: "Lora", serif;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+}
+
+main {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+h1, h2 {
+    font-family: var(--font-heading);
+    text-align: center;
+}
+
+h1 {
+    color: var(--color-accent);
+}
+
+section {
+    margin: 25px 0;
+    padding: 25px;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-soft);
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--color-accent);
+    color: var(--color-white);
+    font-family: var(--font-body);
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--color-text);
+}
+
+#display {
+    font-size: 2rem;
+    text-align: center;
+    color: var(--color-accent);
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--color-gold);
+    border-radius: 5px;
+    font-family: var(--font-body);
+}
+
+#greeting-message {
+    color: var(--color-accent);
+}
+
+#message.success {
+    color: green;
+}
+
+#message.error {
+    color: red;
+}

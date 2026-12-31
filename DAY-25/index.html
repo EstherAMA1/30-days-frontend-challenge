@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 25 of 30 days of coding</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+        <main>
+        <h1>Making magic is our forte.</h1>
+
+        <section class="counter">
+            <h2>Bag Quantity</h2>
+            <p id="display">0</p>
+
+            <button type="button" id="add-button">Add</button>
+            <button type="button" id="subtract-button">Subtract</button>
+            <button type="button" id="reset-button">Reset</button>
+        </section>
+
+        <section class="appreciation">
+            <h2>Thank You for Choosing Beads2Bags</h2>
+
+            <label for="customer-name">Your Name</label>
+            <input type="text" id="customer-name" placeholder="Enter your name">
+
+            <p id="greeting-message">Thank you for your order!</p>
+        </section>
+
+        <section class="order">
+            <h2>Place Your Order</h2>
+
+           <form id="order-form" novalidate>
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+
+                <button type="submit">Place Order</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
